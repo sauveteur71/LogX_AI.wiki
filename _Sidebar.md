@@ -11,6 +11,7 @@
 - [Logbook au quotidien](Logbook-quotidien)
 - [Faire un concours](Faire-un-concours)
 - [Piloter sa radio](Piloter-sa-radio)
+- [Modes numériques (FT8/RTTY)](Modes-Numeriques)
 
 **Trafic & DX**
 - [Cartes, propagation, chasse](Cartes-Propagation-Chasse)
@@ -24,4 +25,4 @@
 - [Dépannage](Depannage)
 
 ---
-[Dépôt GitHub](https://github.com/sauveteur71/radioaamateur-program-Contest)
+[Dépôt GitHub](https://github.com/sauveteur71/LogX_AI)

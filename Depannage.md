@@ -5,8 +5,8 @@
 - **Un téléphone/second PC n'arrive pas à se connecter du tout** (la page ne charge jamais) : c'est presque toujours le **pare-feu Windows** du PC serveur — deux réglages à faire **sur le PC qui fait tourner LogX AI** :
   1. Le WiFi doit être en réseau **« Privé »** (pas « Public ») : Paramètres Windows → Réseau et Internet → Wi-Fi → cliquez votre réseau → Type de profil réseau → **Réseau privé**. Sur un réseau « Public », Windows bloque toutes les connexions entrantes.
   2. Au premier lancement de `LogXAI.exe`, quand Windows demande « Autoriser l'accès » : cochez **Réseaux privés** puis **Autoriser l'accès**. Si la fenêtre n'apparaît plus, ajoutez la règle à la main : Sécurité Windows → Pare-feu → Paramètres avancés → Règles de trafic entrant → Nouvelle règle → Port TCP **8080** → Autoriser (profil Privé).
-- **Le copilote IA ne répond pas** : vérifiez la clé API en CONFIG (icône ❓ à côté du champ pour son explication) ; sans clé, tout le reste du logiciel reste utilisable.
-- **Un champ de configuration n'est pas clair** : cliquez l'icône **❓** à côté, ou ouvrez l'assistant **🤖** (voir [§5](#5-configurer-sa-station--le-hub-de-catégories)).
+- **Le copilote IA ne répond pas** : vérifiez la clé API en CONFIG (icône **?** à côté du champ pour son explication) ; sans clé, tout le reste du logiciel reste utilisable.
+- **Un champ de configuration n'est pas clair** : cliquez l'icône **?** à côté, ou ouvrez l'assistant flottant (voir [§5](#5-configurer-sa-station--le-hub-de-catégories)).
 - **Le pilotage radio ne répond pas** : vérifiez le bon port série (Gestionnaire de périphériques Windows) et que la vitesse (bauds) correspond exactement au réglage de la radio.
 - **Le chat multi-opérateur n'apparaît pas** : il n'est visible qu'en configuration **multi-opérateur** (plusieurs opérateurs déclarés et section MO*) — en single-op, le panneau est masqué, c'est normal.
 - **Un récepteur WebSDR est marqué « injoignable »** : ce sont des services bénévoles tiers, pas hébergés par LogX AI — réessayez plus tard ou choisissez-en un autre dans la liste.
@@ -42,8 +42,10 @@ LogX AI est conçu pour rester utilisable même sans aucune connexion Internet �
 
 ---
 
-*Dernière mise à jour : 25 juillet 2026 — nouvelle page **🎯 CHASSE** : les cinq panneaux de cibles (stations POTA/SOTA/WWFF, châteaux WCA, need list du cluster) ont quitté la page PROPAG. Chapitre 9 : entrée CHASSE ajoutée aux deux listes d'onglets, nouvelle section §9.5, panneaux retirés de la section PROPAG (WEBSDR et CALENDRIER renumérotés §9.6 et §9.7), et chapitre 10 corrigé (les stations en direct sont sur CHASSE).*
+*Dernière mise à jour : 12 août 2026 — vérification passée sur le logiciel v1.0 : aucun problème de fond obsolète repéré, correction de deux icônes de champ d'aide décrites comme l'emoji ❓ alors que c'est un simple caractère **?** depuis la conversion des icônes en SVG, et suppression de la mention 🤖 pour le bouton assistant flottant (désormais une icône SVG, plus un emoji).*
 
-*Mise à jour précédente : 25 juillet 2026 — ajout au chapitre Dépannage : le bandeau « FILES »/liste de requêtes réseau qui inquiète certains utilisateurs est en fait l'onglet Réseau des outils de développement du navigateur (F12), pas un composant de LogX AI.*
+*Mise à jour précédente : 25 juillet 2026 — nouvelle page **🎯 CHASSE** : les cinq panneaux de cibles (stations POTA/SOTA/WWFF, châteaux WCA, need list du cluster) ont quitté la page PROPAG. Chapitre 9 : entrée CHASSE ajoutée aux deux listes d'onglets, nouvelle section §9.5, panneaux retirés de la section PROPAG (WEBSDR et CALENDRIER renumérotés §9.6 et §9.7), et chapitre 10 corrigé (les stations en direct sont sur CHASSE).*
 
-*Mise à jour antérieure : 22 juillet 2026 — refonte complète du guide : nouveau plan en 15 chapitres reflétant l'état actuel du logiciel (4 modes d'utilisation dont RADIOCLUB, menus déroulants opérateur/bande/mode, ESM, décodeur CW, panneau EME, ouvertures par région, sorties portables POTA/SOTA/WWFF/IOTA/WCA avec bases embarquées, chasse aux DXpéditions, écran mural utilisable dans tous les modes, 6 fournisseurs IA, chat multi-op).*
+*Mise à jour antérieure : 25 juillet 2026 — ajout au chapitre Dépannage : le bandeau « FILES »/liste de requêtes réseau qui inquiète certains utilisateurs est en fait l'onglet Réseau des outils de développement du navigateur (F12), pas un composant de LogX AI.*
+
+*Mise à jour plus ancienne : 22 juillet 2026 — refonte complète du guide : nouveau plan en 15 chapitres reflétant l'état actuel du logiciel (4 modes d'utilisation dont RADIOCLUB, menus déroulants opérateur/bande/mode, ESM, décodeur CW, panneau EME, ouvertures par région, sorties portables POTA/SOTA/WWFF/IOTA/WCA avec bases embarquées, chasse aux DXpéditions, écran mural utilisable dans tous les modes, 6 fournisseurs IA, chat multi-op).*

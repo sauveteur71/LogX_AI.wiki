@@ -13,7 +13,9 @@ Le panneau de gauche, titré **⌨ SAISIE QSO**, est conçu pour être piloté a
 Ces deux sélecteurs partagent le même principe : un bouton qui affiche la valeur courante (flèche ▼), et un clic ouvre une grille de choix. C'est volontaire : afficher en permanence jusqu'à 17 boutons de bande (de 1,8 MHz à 47 GHz) ou 40 boutons d'opérateur serait illisible. Les grilles se referment d'un clic en dehors.
 
 - **OPÉRATEUR** (bouton orange, pour le distinguer des sélecteurs cyan) : la grille liste les indicatifs réellement déclarés dans votre configuration (jusqu'à 40 en mode radioclub) — la couleur d'étiquette propre à chaque opérateur apparaît dans la colonne OP de la table du log et dans le classement des opérateurs. Ce sélecteur est **masqué** si vous opérez seul : catégorie single-op, un seul opérateur configuré, ou mode LOGBOOK SIMPLE.
-- **BANDE** : la grille ne propose que les bandes **autorisées par le concours choisi** (ex. IARU VHF = 144 MHz seulement) et cochées dans votre CONFIG. Les libellés sont en longueur d'onde (« 2m », « 70cm », « 23cm », et 160m→10m en HF). Changer de bande pré-remplit la fréquence (fréquence d'appel de la bande, ou fréquence réelle de la radio si le pilotage CAT est actif et déjà dans cette bande), met à jour le numéro envoyé (les séries sont comptées par bande), rafraîchit le Le band map affiche **deux sources** : les spots du cluster DX, et **les stations que vous avez entendues vous-même** en balayant la bande — celles-ci portent l'icône 👂 et une couleur distincte, pour que vous sachiez toujours si vous regardez une information du réseau ou votre propre note. C'est la moitié « Search & Pounce » : en concours mono-opérateur, une station entendue mais que personne n'a spottée était jusqu'ici perdue.
+- **BANDE** : la grille ne propose que les bandes **autorisées par le concours choisi** (ex. IARU VHF = 144 MHz seulement) et cochées dans votre CONFIG. Les libellés sont en longueur d'onde (« 2m », « 70cm », « 23cm », et 160m→10m en HF). Changer de bande pré-remplit la fréquence (fréquence d'appel de la bande, ou fréquence réelle de la radio si le pilotage CAT est actif et déjà dans cette bande), met à jour le numéro envoyé (les séries sont comptées par bande), rafraîchit le **📻 BAND MAP** et remet le focus sur l'indicatif.
+
+Le band map affiche **deux sources** : les spots du cluster DX, et **les stations que vous avez entendues vous-même** en balayant la bande — celles-ci portent l'icône 👂 et une couleur distincte, pour que vous sachiez toujours si vous regardez une information du réseau ou votre propre note. C'est la moitié « Search & Pounce » : en concours mono-opérateur, une station entendue mais que personne n'a spottée était jusqu'ici perdue.
 
 Trois gestes, tous au clavier :
 
@@ -24,9 +26,6 @@ Trois gestes, tous au clavier :
 | **Ctrl+↑** | saute au spot suivant vers le haut |
 
 Les notes sont **enregistrées sur le serveur** : elles survivent à un rechargement de page, et en multi-opérateur la station entendue depuis un poste est visible des autres. Elles **s'effacent d'elles-mêmes au bout de 30 minutes** — en concours, une station entendue il y a une heure a presque sûrement changé de fréquence, et l'afficher encore vous enverrait sur une fréquence vide.
-
-
-**📻 BAND MAP** et remet le focus sur l'indicatif.
 
 #### La barre de trafic portable (POTA, SOTA, IOTA, WWFF…)
 
@@ -41,7 +40,7 @@ Champ texte libre (exemple affiché : 144.300). Deux intelligences :
 
 #### MODE
 
-Même principe bouton + grille que la bande. Les modes proposés sont ceux du concours (ex. CQ WW SSB → SSB seul ; ARRL Field Day → SSB/CW/FT8/FT4/RTTY), filtrés par vos réglages de CONFIG. Passer en CW affiche le panneau des macros et le décodeur ; passer en phonie affiche le keyer vocal (voir §6.4).
+Même principe bouton + grille que la bande. Les modes proposés sont ceux du concours (ex. CQ WW SSB → SSB seul ; ARRL Field Day → SSB/CW/FT8/FT4/RTTY), filtrés par vos réglages de CONFIG. Passer en CW affiche le panneau des macros et le décodeur ; passer en phonie affiche le keyer vocal (voir §6.4). **Depuis le 11/08/2026, passer en FT8 ou en RTTY n'affiche plus aucun panneau ici** : le décodage/l'émission de ces deux modes ont été extraits dans leurs propres fenêtres détachables, ouvertes depuis le lien de nav **MODE NUMÉRIQUE** — voir [Modes-Numeriques](Modes-Numeriques) pour le détail. Le sélecteur MODE du logbook reste utile pour loguer un QSO FT8/RTTY passé ailleurs.
 
 #### INDICATIF CORRESPONDANT
 
@@ -130,9 +129,12 @@ Appuyez sur **?** (ou cliquez le bouton **?** de l'en-tête) pour afficher le mo
 | Ctrl+Z | Annuler le dernier QSO enregistré |
 | Ctrl+F | Focus sur le champ INDICATIF |
 | F1 – F8 | Macros — clic pour copier, double-clic pour modifier |
+| Ctrl+↑ / Ctrl+↓ | Search & Pounce : sauter au spot précédent/suivant du band map (QSY + indicatif pré-rempli, détaillé en §6.1) |
+| Ctrl+Entrée | Noter la station entendue dans le band map, à la fréquence où la radio est posée |
+| Ctrl+Espace | SO2R : basculer l'émission sur l'autre radio (QSY, macros et manipulateur suivent) |
 | ? | Afficher/masquer cette aide |
 
-Précisions utiles : Ctrl+Z demande toujours confirmation (avec l'indicatif, la bande et l'heure du QSO concerné) ; la touche ? est ignorée pendant une saisie dans un champ ; Échap ferme aussi l'édition de QSO, la vérification, les diplômes et l'aperçu d'import ; Ctrl+F (ou Cmd+F sur Mac) est détourné de la recherche du navigateur vers le champ indicatif.
+Précisions utiles : Ctrl+Z demande toujours confirmation (avec l'indicatif, la bande et l'heure du QSO concerné) ; la touche ? est ignorée pendant une saisie dans un champ ; Échap ferme aussi l'édition de QSO, la vérification, les diplômes et l'aperçu d'import ; Ctrl+F (ou Cmd+F sur Mac) est détourné de la recherche du navigateur vers le champ indicatif. Ctrl+Espace est réservé à une configuration **SO2R** (deux radios pilotées en parallèle, réglage avancé de CONFIG) : sans deuxième radio configurée, il ne fait rien.
 
 ### 6.4 Macros CW, keyer vocal et CALLBOT
 
@@ -157,11 +159,9 @@ Attention à la convention : dans les macros CW, `{CALL}` est **votre** indicati
 
 #### 🎙 KEYER VOCAL (modes phonie)
 
-**📠 DÉCODEUR RTTY.** En mode RTTY, un panneau de décodage remplace celui du CW. Il écoute l'audio de réception (câble virtuel ou interface dédiée depuis la radio, **pas le micro du PC**) et affiche le texte décodé — sans logiciel externe, là où N1MM s'appuie sur MMTTY, MMVARI ou Fldigi. Réglez **Mark** (2125 Hz par défaut) et le **Shift** (170 Hz, le standard amateur) ; restez à moins de 50 Hz du signal, au-delà le décodage se dégrade.
+**Le décodeur RTTY n'est plus un panneau de LOGBOOK.** Depuis le 11/08/2026, RTTY (comme FT8) a été extrait vers sa propre fenêtre détachable, ouverte depuis le lien de nav **MODE NUMÉRIQUE** (`logx_modes_numeriques.html` → « Ouvrir en fenêtre détachée »). Le principe reste le même — audio de réception (câble virtuel ou interface dédiée, pas le micro du PC), réglages **Mark**/**Shift**, indicatifs décodés cliquables — mais la fenêtre RTTY renvoie l'indicatif choisi directement dans le champ INDICATIF de LOGBOOK (les deux fenêtres restent synchronisées tant qu'elles sont ouvertes dans le même navigateur). Détail complet dans [Modes-Numeriques](Modes-Numeriques). En mode RTTY, LOGBOOK lui-même n'affiche donc plus ni macros ni keyer vocal — la fenêtre RTTY prend le relais.
 
-**Chaque indicatif décodé est cliquable** : un clic le met dans la saisie. C'est ce geste qui fait la vitesse en RTTY — recopier à la main un indicatif déjà affiché est du temps perdu et une source de faute de frappe. Les mots ordinaires (CQ, TEST, DE) et les reports chiffrés ne sont pas cliquables, pour éviter les clics de travers.
-
-Le panneau « 🎙 KEYER VOCAL — clic: jouer · ⏺: enregistrer » remplace les macros quand le mode n'est pas CW. Quatre slots : **CQ**, **RÉPONSE**, **REPORT**, **MERCI**. Le bouton ⏺ enregistre au micro de votre PC (re-clic pour arrêter), ▶ rejoue le message. Le message part **par la radio** : le serveur lève le PTT, l'envoie vers le périphérique de sortie choisi dans CONFIG (le câble vers l'entrée micro de la radio — voir §5, carte Radio), puis relâche le PTT en vérifiant qu'il est bien retombé. La durée de chaque message est affichée sur son bouton. Les enregistrements vivent **sur le serveur** : vous les retrouvez depuis n'importe quel poste du réseau, et ils survivent au vidage du cache du navigateur. Le pilotage radio et le keyer vocal doivent être activés dans CONFIG — sans eux, le PTT ne peut pas être levé et le message est refusé avec un message explicite plutôt que joué dans le vide.
+Le panneau « 🎙 KEYER VOCAL — clic: jouer · ⏺: enregistrer » remplace les macros quand le mode n'est ni CW, ni RTTY, ni SSTV (donc en phonie — SSB, FM...). Quatre slots : **CQ**, **RÉPONSE**, **REPORT**, **MERCI**. Le bouton ⏺ enregistre au micro de votre PC (re-clic pour arrêter), ▶ rejoue le message. Le message part **par la radio** : le serveur lève le PTT, l'envoie vers le périphérique de sortie choisi dans CONFIG (le câble vers l'entrée micro de la radio — voir §5, carte Radio), puis relâche le PTT en vérifiant qu'il est bien retombé. La durée de chaque message est affichée sur son bouton. Les enregistrements vivent **sur le serveur** : vous les retrouvez depuis n'importe quel poste du réseau, et ils survivent au vidage du cache du navigateur. Le pilotage radio et le keyer vocal doivent être activés dans CONFIG — sans eux, le PTT ne peut pas être levé et le message est refusé avec un message explicite plutôt que joué dans le vide.
 
 #### 🤖 CALLBOT (phonie automatisée par la radio)
 
@@ -178,31 +178,47 @@ Le panneau de droite liste tous les QSO avec ces colonnes : **#** (position, pr�
 - **Doublons** : les lignes en double (même indicatif + même bande) sont barrées et estompées — sauf en mode LOGBOOK SIMPLE, où retravailler une station est normal. Les QSO **incomplets** (champ critique manquant) sont sur fond jaune avec ⚠️ : jamais supprimés automatiquement, mais ignorés à l'export.
 - **En arrière-plan** : la table se rafraîchit depuis le serveur toutes les 5 secondes, une sauvegarde locale automatique tourne toutes les 5 minutes (heure affichée dans la barre réseau), les onglets ouverts se synchronisent entre eux, et le navigateur vous avertit si vous tentez de fermer la page en pleine session avec des QSO.
 
-### 6.6 La barre d'outils : tous les boutons
+### 6.6 La barre d'outils : boutons fixes et menu ☰ DÉBUT / FIN
+
+**Réorganisée le 11/08/2026** suite à un retour direct : « le logbook a énormément d'icônes qui ne servent qu'à la fin d'un concours ou au début ; épure cette page ». Sur trente commandes recensées, onze n'étaient utiles qu'avant ou après l'épreuve — elles encombraient la barre pendant tout le trafic pour rien. Le principe retenu : ne restent en permanence visibles que les commandes qu'on touche **la main sur le manipulateur** ; tout le reste part dans un menu déroulant unique.
+
+#### Les boutons toujours visibles
 
 | Bouton | Rôle |
 |---|---|
 | **🗺️ CARTE** | Bascule la table en carte OpenStreetMap : marqueur jaune pour votre station, un point par correspondant coloré par bande, lignes vers chaque DX, popup par contact (indicatif, locator, bande/mode, km, points). Signale les contacts sans locator non affichés. Le bouton devient **📋 TABLEAU** pour revenir. |
-| **📥 EDI** | Export officiel REG1TEST : validation préalable (incomplets ignorés, sans-locator = 0 pt, doublons signalés), puis **un fichier .edi par bande** avec l'en-tête complet issu de votre config (indicatif, locator, section, club, opérateurs, matériel, antennes, soapbox par bande). **Si le concours actif est un concours HF** (CQ WW, WPX, ARRL, REF CDF HF, IARU HF, WAE), ce même bouton génère automatiquement un **Cabrillo 3.0** à la place. Un rappel final affiche l'adresse de soumission et le délai. |
-| **📥 ADIF** | Export .adif des QSO valides (confirmation si des incomplets sont écartés). |
-| **📥 CSV** | Export tableur, 14 colonnes (date, heure, indicatif, bande, mode, échanges, locator, distance, points, opérateur…). |
-| **📂 IMPORTER** | Import ADIF en deux temps : un aperçu chiffre les QSO valides, les nouveaux et les doublons exacts déjà présents (comparaison indicatif + bande + mode + date + heure), puis **✅ CONFIRMER L'IMPORT** (grisé s'il n'y a rien de nouveau). |
-| **📡 ON4KST** | Copie dans le presse-papier une annonce prête à coller dans le chat ON4KST (votre indicatif, locator, fréquence, mode). Un rappel « 📡 PENSE À REPOSTER TON CQ » surgit toutes les 10 minutes pendant le concours. Masqué en mode débutant. |
 | **📡 SELF-SPOT** | Publie votre indicatif et votre fréquence sur le cluster DX (visible seulement si l'auto-spot est activé dans la config). La confirmation rappelle : « ⚠️ Vérifie que l'auto-spot est autorisé par le règlement du concours. » |
-| **🖥️ SCOPE** | Ouvre le bandscope graphique dans une fenêtre séparée, pensée pour un second écran. |
-| **🖥️ MUR** | Ouvre l'écran mural (scores + flux des QSO) pour un second écran ou un vidéoprojecteur en radioclub. |
 | **✉ QTC : N** | Visible uniquement en WAE : enregistre un échange de QTC (indicatif + nombre de 1 à 10 ; 1 point chacun, maximum 10 par station). Le compteur du bouton se met à jour. |
-| **📦 ARCHIVER** | Conserve le log du concours actif dans un dossier permanent (log, Cabrillo, ADIF, résumé). La confirmation propose deux issues : OK = archiver **et** vider ce concours du log actif ; Annuler = archiver **sans** rien effacer. Masqué en LOGBOOK SIMPLE. |
-| **💾 SAUVEGARDER** | Sauvegarde immédiate vers le dossier configuré (NAS Synology, Dropbox…). Une sauvegarde automatique existe aussi si vous l'avez activée dans la CONFIG. |
-| **🗑️ NOUVEAU LOG** | Réinitialisation protégée par **deux** confirmations : un message expliquant que les QSO sont d'abord archivés dans un dossier permanent (rien n'est perdu), puis la saisie obligatoire du mot « RESET ». Les compteurs de série repartent à zéro. |
-| **📊 STATS** | Modal **📊 STATISTIQUES DU CONCOURS**, 3 onglets : **📈 TAUX QSO/HEURE** (histogramme), **📡 PAR BANDE** (QSO/points/multiplicateurs/score par bande), **⏱ HEURE × BANDE** (table croisée). |
-| **🔍 VÉRIFIER** | Validateur du log **avant soumission** : doublons, locators absents ou invalides, distances anormales, départements invalides, QSO hors fenêtre du concours. Chaque constat propose « ✏️ Corriger » et « 🗑 Supprimer », avec re-vérification. |
-| **🏅 DIPLÔMES** | Modal **🏅 DIPLÔMES & QSL**, votre carnet permanent tous concours : DXCC travaillés/confirmés, départements français (barre de progression et manquants), continents, matrice bande × mode, et la section **📮 QSL** avec envois eQSL, ClubLog, QRZCQ, HRDLog et téléchargement des confirmations LoTW (boutons grisés tant que le service correspondant n'est pas configuré). |
-| **✅ CHECKLIST** | **✅ CHECKLIST AVANT CONCOURS** : 5 contrôles — configuration complète, base d'indicatifs chargée, serveur connecté, heure du PC synchronisée (seuil 30 s), postes connectés. |
+| **AIDE** | Raccourci direct vers l'assistant IA de CONFIG, pour poser une question sans quitter des yeux le log en cours de concours. |
+| **PROPAG.** | Prédiction de propagation VOACAP pour l'indicatif actuellement saisi (réglage avancé, masqué en mode débutant). |
+
+**SCOPE, MUR et le filtre BANDES ont été retirés sans remplacement direct** de cette barre : ils font double emploi avec le menu **🗔 DISPOSITION** de la barre de statut (voir « La barre de statut, présente sur toutes les pages » en fin de chapitre), disponible depuis n'importe quelle page et capable d'enregistrer des agencements nommés — trois boutons de moins sans rien perdre.
+
+#### Le menu ☰ DÉBUT / FIN
+
+Un seul bouton regroupe tout ce qui encadre une session — préparation et clôture — et **s'adapte au mode d'utilisation en cours** : en LOGBOOK SIMPLE ou en mode expédition, il n'y a ni règlement à respecter ni score à soumettre, donc VÉRIFIER/EDI/ARCHIVER n'apparaissent pas.
+
+| Groupe | Éléments |
+|---|---|
+| **AVANT LA SESSION** | **✅ CHECKLIST** (5 contrôles : configuration complète, base d'indicatifs chargée, serveur connecté, heure du PC synchronisée à 30 s près, postes connectés — visible seulement si un concours est actif) · **📂 IMPORTER un log** (ADIF — formats sources courants : N1MM+, Win-Test, DXLog, Log4OM, Cloudlog, LoTW... — aperçu chiffrant les QSO valides, nouveaux et doublons exacts avant confirmation) |
+| **SUIVI** | **📊 STATS** (rythme et répartition, 3 onglets : taux QSO/heure, par bande, heure × bande) · **🏅 DIPLÔMES & QSL** (voir description ci-dessous) · et, réservés au mode expert (masqués en mode débutant) : 🔎 FILTRE AVANCÉ, 🧬 RECHERCHE DE DOUBLONS, 🌐 RE-RÉSOUDRE (locator/état), 📋 CONTRÔLE DE NET |
+| **APRÈS LA SESSION** | **🔍 VÉRIFIER le log avant envoi** (visible si concours actif) · **📥 Exporter le log** — le libellé du bouton change selon ce qu'attend l'organisateur : « **(EDI)** » pour un concours VHF/UHF REG1TEST, « **(Cabrillo)** » pour tout concours HF (CQ WW, WPX, ARRL, REF CDF HF, IARU HF, WAE...) — le format n'est plus deviné, il vient du règlement de chaque concours · **📥 Exporter ADIF** · **📥 Exporter CSV** · **🖼️ CARTE QSL — designer imprimable** (nouveau, voir ci-dessous) · **📦 ARCHIVER ce concours** (si concours actif) · **💾 SAUVEGARDER maintenant** · **📡 Message ON4KST** (si concours actif) |
+| *(isolé, en rouge)* | **🗑️ NOUVEAU LOG** — réinitialisation protégée par deux confirmations : un message expliquant que les QSO sont d'abord archivés dans un dossier permanent (rien n'est perdu), puis la saisie obligatoire du mot « RESET ». Les compteurs de série repartent à zéro. |
+
+Détail des éléments hérités de l'ancienne barre, inchangés dans leur fonctionnement :
+- **Exporter le log (EDI)** : validation préalable (incomplets ignorés, sans-locator = 0 pt, doublons signalés), puis un fichier .edi par bande avec l'en-tête complet issu de votre config. Un rappel final affiche l'adresse de soumission et le délai.
+- **DIPLÔMES & QSL** : votre carnet permanent tous concours — DXCC travaillés/confirmés, départements français (barre de progression et manquants), continents, matrice bande × mode, et la section 📮 QSL avec envois eQSL, ClubLog, QRZCQ, HRDLog et téléchargement des confirmations LoTW (boutons grisés tant que le service correspondant n'est pas configuré).
+- **ARCHIVER** : la confirmation propose deux issues — OK = archiver **et** vider ce concours du log actif ; Annuler = archiver **sans** rien effacer.
+- **SAUVEGARDER** : sauvegarde immédiate vers le dossier configuré (NAS Synology, Dropbox…) ; une sauvegarde automatique existe aussi si vous l'avez activée dans la CONFIG.
+- **ON4KST** : copie dans le presse-papier une annonce prête à coller dans le chat (indicatif, locator, fréquence, mode) ; un rappel « 📡 PENSE À REPOSTER TON CQ » surgit toutes les 10 minutes pendant le concours.
+
+#### 🖼️ Carte QSL — le designer imprimable (nouveau)
+
+Accessible par **☰ DÉBUT / FIN → CARTE QSL — designer imprimable**, ce panneau dessine une carte QSL prête à imprimer, entièrement dans le navigateur (rendu sur un `<canvas>`, comme le proposent Wavelog, Log4OM ou GridTracker2). Choisissez le QSO à représenter dans une liste cherchable (les plus récents en tête), un **gabarit** (« Classique » ou « Épuré »), une **image de fond** optionnelle (votre propre photo de station ou de QTH), et un message personnalisable (`73 de {MYCALL} — merci pour ce QSO !` par défaut, avec `{MYCALL}` qui se remplace automatiquement). L'aperçu se met à jour en direct. Deux boutons téléchargent le résultat en **PNG** ou en **JPG**, prêt à envoyer à l'impression ou à joindre à un e-mail.
 
 ### 6.7 Le décodeur CW intégré
 
-LogX AI embarque un décodeur Morse temps réel qui tourne entièrement dans le navigateur, sans logiciel supplémentaire. Le panneau **🔤 DÉCODEUR CW** est fixé en bas à gauche de l'écran et **n'apparaît qu'en mode CW** — dans les autres modes il s'efface, comme le décodeur RTTY n'apparaît qu'en RTTY (en-tête cliquable pour l'ouvrir ou le replier ; la vitesse détectée en mots/minute s'affiche dans l'en-tête).
+LogX AI embarque un décodeur Morse temps réel qui tourne entièrement dans le navigateur, sans logiciel supplémentaire. Le panneau **🔤 DÉCODEUR CW** est fixé en bas à gauche de l'écran et **n'apparaît qu'en mode CW** — dans les autres modes il s'efface, comme le décodeur SSTV (§ ci-dessous) n'apparaît qu'en mode SSTV (en-tête cliquable pour l'ouvrir ou le replier ; la vitesse détectée en mots/minute s'affiche dans l'en-tête). Depuis le 11/08/2026, c'est le seul décodeur qui reste dans LOGBOOK : FT8 et RTTY ont leur propre fenêtre détachable (voir la note sous MODE, §6.1, et [Modes-Numeriques](Modes-Numeriques)) — LOGBOOK garde le CW « à demeure » car son fonctionnement (rythme, macros au clavier) diffère trop d'un cycle de décodage indépendant pour justifier une fenêtre séparée.
 
 **Prérequis matériel important** : il doit écouter **l'audio de réception de votre radio** (câble audio virtuel ou interface dédiée), **pas le micro du PC**. Choisissez le bon périphérique d'entrée dans le sélecteur — le navigateur demande une autorisation micro à l'ouverture pour pouvoir lister les périphériques. Réglez le **Ton (Hz)** sur la tonalité de votre récepteur (650 Hz par défaut, réglable de 300 à 1200, même en cours de décodage), puis **▶ Démarrer**. Le texte décodé défile ; **🗑 Effacer** vide la zone.
 

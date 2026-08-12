@@ -4,7 +4,7 @@ Que vous opériez depuis un parc, un sommet ou un château, LogX AI intègre les
 
 ### Les cinq programmes avec base intégrée
 
-Les bases officielles sont téléchargées automatiquement en arrière-plan, conservées localement et rafraîchies au bout de 30 jours. Au tout premier lancement, l'interface affiche « ⏳ Chargement de la base (peut prendre jusqu'à une minute la première fois)… » — rien n'est bloqué pendant ce temps, et la saisie manuelle d'une référence reste toujours possible.
+Les bases officielles sont téléchargées automatiquement en arrière-plan, conservées localement et rafraîchies au bout de 30 jours. Au tout premier lancement, l'interface affiche « Chargement de la base (peut prendre jusqu'à une minute la première fois)… » — rien n'est bloqué pendant ce temps, et la saisie manuelle d'une référence reste toujours possible.
 
 | Programme | Base intégrée (source officielle) | Spots en direct | Minimum de QSO |
 |---|---|---|---|
@@ -22,16 +22,16 @@ Le programme des phares **ARLHS — Lighthouses (2 QSO)** est bien proposé dans
 
 ### Déclarer votre sortie
 
-Tout se passe dans CONFIG, carte **🏝️ 14. EXPÉDITION / PORTABLE**, section **🏕️ TRAFIC EN PORTABLE (POTA / SOTA / IOTA / WWFF / ARLHS / WCA)** :
+Tout se passe dans CONFIG, carte **14. EXPÉDITION / PORTABLE**, section **TRAFIC EN PORTABLE (POTA / SOTA / IOTA / WWFF / ARLHS / WCA)** :
 
 1. **PROGRAMME** : choisissez votre programme dans la liste (« POTA — Parks on the Air (10 QSO) », « SOTA — Summits on the Air (4 QSO) », etc.), ou laissez « Désactivé (concours normal) » hors sortie portable.
 2. **MA RÉFÉRENCE** : tapez le code (ex. FR-0123) **ou le nom** du lieu — l'auto-complétion interroge la base intégrée, sans tenir compte des accents, dès 2 caractères. La validité du format s'affiche sous le champ, avec un rappel des formats attendus : « POTA : XX-NNNN · SOTA : XX/RR-NNN · IOTA : CC-NNN · WWFF : XXFF-NNNN · ARLHS : XXX-NNN · WCA : X-NNNNN ».
 
 ### Les références à proximité (dont les sommets SOTA)
 
-Sous la référence, un bloc « À PROXIMITÉ » vous évite de chercher le bon code sur une carte : cliquez **🔍 Chercher autour de moi** et LogX liste les références situées autour de votre locator, avec distance et point cardinal, dans un rayon réglable (60 km par défaut, de 5 à 500 km). Un clic sur un résultat remplit directement le champ de référence. Pour SOTA, c'est l'équivalent du « Range Calculator » de sotamaps.org — mais calculé localement, sur la base déjà chargée, sans aucun service tiers ; idéal pour planifier une sortie ou trouver un second sommet à enchaîner.
+Sous la référence, un bloc « À PROXIMITÉ » vous évite de chercher le bon code sur une carte : cliquez **Chercher autour de moi** et LogX liste les références situées autour de votre locator, avec distance et point cardinal, dans un rayon réglable (60 km par défaut, de 5 à 500 km). Un clic sur un résultat remplit directement le champ de référence. Pour SOTA, c'est l'équivalent du « Range Calculator » de sotamaps.org — mais calculé localement, sur la base déjà chargée, sans aucun service tiers ; idéal pour planifier une sortie ou trouver un second sommet à enchaîner.
 
-Deux exceptions, affichées honnêtement dans l'interface : pour WCA, le bloc indique « ⚠️ Non disponible pour ce programme : la base officielle ne fournit aucune coordonnée GPS par référence… La recherche par nom reste disponible » ; et pour ARLHS, ni suggestion ni proximité (pas de base, voir plus haut).
+Deux exceptions, affichées honnêtement dans l'interface : pour WCA, le bloc indique « Non disponible pour ce programme : la base officielle ne fournit aucune coordonnée GPS par référence, impossible de calculer une distance. » (la recherche par nom reste disponible juste au-dessus, dans MA RÉFÉRENCE) ; et pour ARLHS, ni suggestion ni proximité (pas de base, voir plus haut).
 
 ### La barre de progression et le P2P dans le logbook
 
@@ -41,11 +41,11 @@ Dès qu'un programme et une référence sont configurés, une barre de trafic po
 
 ### La chasse : les stations en direct
 
-Sur la page **🎯 CHASSE** (onglet à droite de PROPAG, voir §9.5), quatre panneaux montrent qui est actuellement (ou bientôt) en l'air :
+Sur la page **CHASSE** (onglet à droite de PROPAG, voir §9.5), quatre panneaux montrent qui est actuellement (ou bientôt) en l'air :
 
-- **🏞️ STATIONS POTA EN DIRECT**
-- **🏔️ STATIONS SOTA EN DIRECT**
-- **🌳 STATIONS WWFF EN DIRECT**
-- **🏰 CHÂTEAUX WCA/COTA — ANNONCÉS** (sorties planifiées, annoncées à l'avance — pas des spots temps réel)
+- **STATIONS POTA EN DIRECT**
+- **STATIONS SOTA EN DIRECT**
+- **STATIONS WWFF EN DIRECT**
+- **CHÂTEAUX WCA/COTA — ANNONCÉS** (sorties planifiées, annoncées à l'avance — pas des spots temps réel)
 
 C'est l'outil du chasseur : repérez une station, contactez-la, et si vous êtes vous-même en portable, notez sa référence dans **RÉF. CORRESPONDANT (P2P / S2S)** pour marquer le contact programme-à-programme.

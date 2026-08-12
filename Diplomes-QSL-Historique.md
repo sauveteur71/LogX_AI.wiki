@@ -4,7 +4,7 @@ Le score d'un concours s'arrête à la fin du concours ; vos diplômes, eux, se 
 
 ### 12.1 Le modal Diplômes
 
-Dans la barre du **📋 LOGBOOK**, cliquez sur **🏅 DIPLÔMES** (infobulle : « Diplômes (DXCC, départements) travaillés/confirmés à vie + envoi/synchro QSL (eQSL, ClubLog, LoTW) »). La fenêtre **🏅 DIPLÔMES & QSL** s'ouvre et présente, de haut en bas :
+**L'accès a changé depuis la création de cette page.** Dans la barre du **📋 LOGBOOK**, ouvrez le menu **☰ DÉBUT / FIN ▾** (regroupe tout ce qui encadre une session : import, stats, contrôle, exports, archivage, diplômes), section **SUIVI**, puis cliquez sur **🏅 DIPLÔMES & QSL**. La fenêtre s'ouvre et présente, de haut en bas :
 
 | Section | Ce qu'elle affiche |
 |---|---|
@@ -12,10 +12,22 @@ Dans la barre du **📋 LOGBOOK**, cliquez sur **🏅 DIPLÔMES** (infobulle : �
 | **🌍 DXCC (pays)** | « X travaillés · Y confirmés » |
 | **🇫🇷 Départements métropole** | « X/96 · Y conf. » avec barre de progression, plus **🏝️ Outre-mer** si vous en avez, et la liste « Départements manquants » (40 affichés au maximum) |
 | **🗺️ Continents** | Les continents travaillés, avec le détail par bande (par ex. « 144 MHz : N QSO / M DXCC ») |
+| **🏅 DIPLÔMES** (classiques) | Sept diplômes calculés rétroactivement sur tout le carnet : **WAZ** (40 zones CQ), **Zones ITU/RSGB** (90 zones — un découpage différent du WAZ, à ne pas confondre), **WAC** (6 continents, IARU — l'Antarctique ne compte pas), **WAS** (50 états US, ARRL — DC ne compte pas séparément ; nécessite que l'état soit renseigné, par saisie manuelle ou import LoTW/ClubLog, sinon la case reste « état non renseigné »), **DXCC Challenge** (ARRL — une case par couple entité × bande), **VUCC** (carrés QRA/Maidenhead 4 caractères, avec détail par bande) et **CQ DX Field** (champs QRA 2 caractères) |
 | **🧮 WORKED MATRIX — bande × mode** | Une grille bande × CW / PHONE / DIGITAL. SSB, USB, LSB, AM et FM comptent en PHONE ; FT8, FT4, RTTY, PSK, JS8, etc. en DIGITAL. Chaque case indique les QSO travaillés et, en vert, les confirmés — c'est l'outil idéal pour repérer les cases vides à remplir pour le DXCC ou le WAS |
+| **🏆 RECORDS DX** | Le tableau complet des plus grandes distances par bande (voir §12.2), directement dans le modal — plus besoin d'aller le chercher dans CONFIG |
+| **📅 ACTIVITÉ** | Un petit graphique du nombre de QSO par jour sur les 21 derniers jours |
 | **📮 QSL** | Le nombre de QSO confirmés, et les boutons d'envoi/synchro décrits au §12.4 |
 
 **Travaillé ou confirmé ?** Le « travaillé » est calculé à partir de vos propres QSO. Le « confirmé » vient exclusivement des confirmations importées depuis LoTW (voir §12.4). Tant que vous n'avez jamais lancé cette synchro, tout le carnet fonctionne normalement mais les compteurs « confirmés » restent à zéro — le modal l'indique clairement : « Aucune confirmation importée — synchronise LoTW ci-dessous pour voir le “confirmé”. »
+
+### 12.1 bis « ZONES TRAVAILLÉES » — la carte séparée de suivi géographique
+
+Ne confondez pas le modal ci-dessus (carnet complet, tous diplômes) avec la page **ZONES TRAVAILLÉES** de la barre de navigation principale (anciennement « DÉPARTEMENTS » — renommée car son usage dépasse désormais la France). Elle affiche une vraie carte (Leaflet) + un tableau de chasse, avec un sélecteur d'**ÉCHELLE** :
+
+- **🇫🇷 France (départements)** — le mode d'origine : grille des 96 départements métropole + Outre-mer, carte colorée, objectif « verdir toute la France » ;
+- **🇪🇺 Europe**, **🌍 Un continent** (au choix) ou **🌐 Monde (tous les pays)** — le même principe de carte + tableau de chasse, mais appliqué aux pays DXCC plutôt qu'aux départements.
+
+Chaque échelle affiche aussi un panneau « CIBLES — qui peut les donner », pour savoir quelles stations apporteraient une case encore vide.
 
 ### 12.2 Records DX par bande
 
@@ -53,3 +65,22 @@ Points importants :
 - **Sécurité** : tous les identifiants QSL sont « Stockés côté serveur uniquement — jamais renvoyé au navigateur ni à l'IA ». Le modal affiche la date de la dernière synchro de chaque service (« eQSL envoyé le … · LoTW synchro le … »), ou « aucune synchro encore ».
 
 Ces services sont pour la plupart gérés par des bénévoles ou de petites équipes : une indisponibilité ponctuelle de leur côté n'est pas un dysfonctionnement de LogX AI — réessayez simplement plus tard.
+
+### 12.5 Designer de carte QSL imprimable (nouveau)
+
+En plus des QSL électroniques (§12.4), LogX AI sait maintenant générer une **vraie carte QSL papier**, prête à imprimer ou à envoyer en pièce jointe — un outil que Wavelog, Log4OM et GridTracker2 proposaient déjà et qui manquait jusqu'ici.
+
+**Accès** : menu **☰ DÉBUT / FIN ▾** du LOGBOOK, section **APRÈS LA SESSION**, **🖼️ CARTE QSL — designer imprimable**. Disponible dans tous les modes d'utilisation (y compris le mode simple/expédition) : envoyer une carte QSL est une pratique courante, pas un outil réservé aux experts.
+
+**Fonctionnement** — tout se fait localement dans le navigateur, sans nouvel appel serveur :
+
+- **Choix du QSO** : liste déroulante (le plus récent en premier), avec un champ de recherche par indicatif pour retrouver un QSO précis dans un gros log.
+- **Deux gabarits** : *Classique* (cartouche complet avec cadre double filet et tableau détaillé DATE/HEURE/BANDE/MODE/RST/LOCATOR) et *Épuré* (mise en page minimaliste alignée à gauche).
+- **Personnalisation** :
+  - un message libre, avec le raccourci `{MYCALL}` remplacé automatiquement par votre indicatif ;
+  - une **image de fond optionnelle** (upload depuis votre PC), affichée en mode « cover » (recadrée pour remplir le cadre) sous un voile crème translucide qui garde le texte lisible quelle que soit la photo choisie ; un bouton retire l'image à tout moment.
+  - l'indicatif et le locator affichés sont ceux **réellement utilisés pendant ce QSO précis** (utile si vous changez d'indicatif portable, ex. F4GLD/P, en cours de journée), avec repli sur votre indicatif/locator courant si le QSO n'en précise pas.
+- **Rendu** : un aperçu direct dans un canvas HD (1500 × 1000 px, format « carte postale »), qui imite une vraie carte imprimée sur papier (fond crème, filet cuivre) — volontairement différent du thème sombre du reste de l'interface.
+- **Export** : deux boutons de téléchargement, **PNG** (qualité maximale) ou **JPG** (compressé), avec un nom de fichier automatique `QSL_INDICATIF_CORRESPONDANT_DATE.ext`. Aucun envoi automatique — à vous d'imprimer le fichier ou de le joindre à un e-mail/courrier.
+
+Aucun identifiant, aucune connexion à un service tiers n'est nécessaire : c'est un outil 100 % local, indépendant des synchros eQSL/ClubLog/LoTW du §12.4.

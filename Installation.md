@@ -4,7 +4,7 @@ Ce chapitre vous amène d'un ordinateur vierge à l'application ouverte dans vot
 
 ### L'application autonome Windows (recommandée)
 
-Le plus simple est l'exécutable autonome `LogXAI.exe` (environ 35 Mo, dossier `dist`). Il ne nécessite ni Python ni aucune installation préalable. Double-cliquez dessus :
+Le plus simple est l'exécutable autonome `LogXAI.exe` (environ 27 Mo, dossier `dist`). Il ne nécessite ni Python ni aucune installation préalable. Double-cliquez dessus :
 
 1. Une fenêtre noire s'ouvre : c'est le serveur. **Laissez-la ouverte** pendant toute votre session.
 2. Après une à deux secondes, votre navigateur s'ouvre automatiquement sur la page de configuration.
@@ -42,7 +42,7 @@ Si Python est installé sur votre poste, vous pouvez lancer LogX AI directement 
 
 ### Ouvrir LogX AI depuis les autres postes du réseau
 
-La fenêtre noire affiche au démarrage toutes les adresses utiles, dont une ligne « Autres postes WiFi » avec l'adresse exacte à saisir (de la forme `http://IP-DU-PC:8080/...`, l'adresse IP de votre PC étant détectée automatiquement). Les autres opérateurs ouvrent simplement cette adresse dans leur navigateur : aucune installation. Le plus pratique : dans le logbook, le bouton **📋 COPIER** copie l'adresse à envoyer aux autres postes.
+La fenêtre noire affiche au démarrage toutes les adresses utiles, dont une ligne « Autres postes WiFi » avec l'adresse exacte à saisir (de la forme `http://IP-DU-PC:8080/...`, l'adresse IP de votre PC étant détectée automatiquement). Les autres opérateurs ouvrent simplement cette adresse dans leur navigateur : aucune installation. Le plus pratique : dans le logbook, le bouton **COPIER** copie l'adresse à envoyer aux autres postes.
 
 ### Antivirus et lenteur locale
 

@@ -4,7 +4,7 @@ Le copilote transforme le flot brut de spots, de scores et de règlements en con
 
 ### 13.1 Choisir son fournisseur
 
-Dans CONFIG, carte **🤖 15. ASSISTANT IA**, six fournisseurs sont proposés, chacun avec ses modèles :
+Dans CONFIG, carte **15. ASSISTANT IA**, six fournisseurs sont proposés, chacun avec ses modèles :
 
 | Carte | Modèles proposés |
 |---|---|
@@ -15,7 +15,7 @@ Dans CONFIG, carte **🤖 15. ASSISTANT IA**, six fournisseurs sont proposés, c
 | ⚡ **Grok** / xAI | Grok 4.5 (recommandé) · Grok 4.3 (contexte long, 1M tokens) · Grok Build 0.1 (économique) |
 | 🐋 **DeepSeek** | DeepSeek V4 Flash (recommandé/rapide) · DeepSeek V4 Pro (puissant) |
 
-Une clé API s'obtient sur le site du fournisseur choisi (compte développeur, souvent payant à l'usage — quelques centimes par analyse en pratique). Collez-la dans le champ **CLÉ API** ; le format attendu s'affiche en exemple (sk-ant-api03-…, sk-…, AIza…, xai-…). La note sous le champ précise : « 🔒 Stockée localement par fournisseur — jamais partagée ». Chaque fournisseur mémorise **sa** clé : vous pouvez basculer de Claude à Mistral puis revenir sans jamais resaisir. Les appels partent toujours de votre poste, via le serveur local, directement vers le fournisseur choisi — aucun intermédiaire.
+Une clé API s'obtient sur le site du fournisseur choisi (compte développeur, souvent payant à l'usage — quelques centimes par analyse en pratique). Collez-la dans le champ **CLÉ API** ; le format attendu s'affiche en exemple (sk-ant-api03-…, sk-…, AIza…, xai-…). La note sous le champ précise : « Stockée localement par fournisseur — jamais partagée ». Chaque fournisseur mémorise **sa** clé : vous pouvez basculer de Claude à Mistral puis revenir sans jamais resaisir. Les appels partent toujours de votre poste, via le serveur local, directement vers le fournisseur choisi — aucun intermédiaire.
 
 ### 13.2 Ce que le chat sait déjà tout seul
 
@@ -31,7 +31,7 @@ La réponse suit un format imposé : une liste **📡 CONTACTS À FAIRE** class�
 
 ### 13.3 Le débrief post-concours
 
-Après le concours, cliquez sur **🎓 DÉBRIEF** (infobulle : « Analyse du concours écoulé : points forts, axes d'amélioration, ce qui a coûté des points »). Le logiciel calcule d'abord lui-même des statistiques exactes — QSO par heure, répartition par bande, meilleurs DX, kilomètres, périodes de silence — puis les transmet à l'IA qui en fait le récit. Les chiffres viennent donc toujours de vos données, jamais de l'imagination du modèle.
+Après le concours, cliquez sur **DÉBRIEF** (infobulle : « Analyse du concours écoulé : points forts, axes d'amélioration, ce qui a coûté des points »). Le logiciel calcule d'abord lui-même des statistiques exactes — QSO par heure, répartition par bande, meilleurs DX, kilomètres, périodes de silence — puis les transmet à l'IA qui en fait le récit. Les chiffres viennent donc toujours de vos données, jamais de l'imagination du modèle.
 
 ### 13.4 L'analyse de règlement
 
@@ -43,5 +43,5 @@ Fonction précieuse avant un concours inconnu : donnez au copilote le règlement
 
 La page CONFIG offre deux niveaux d'aide :
 
-1. Un **« ? »** à côté de chaque champ connu : explication immédiate tirée d'une base locale d'une centaine de fiches — **sans réseau ni clé API**, dès le premier lancement.
-2. Le bouton flottant **🤖 Assistant** : un panneau de questions libres. Il cherche d'abord dans la base locale ; si une clé IA est renseignée, il peut poser la question au copilote (réponse courte, limitée aux champs réellement présents dans le formulaire). Sans clé, il vous répond avec la base locale et vous indique, le cas échéant : « …configure une clé API (étape PROPAGATION → COPILOTE IA) pour que je puisse répondre plus librement. »
+1. Un **« ? »** à côté de chaque champ connu : explication immédiate tirée d'une base locale d'environ 170 fiches — **sans réseau ni clé API**, dès le premier lancement.
+2. Le bouton flottant **Assistant** : un panneau de questions libres. Il cherche d'abord dans la base locale ; si une clé IA est renseignée, il peut poser la question au copilote (réponse courte, limitée aux champs réellement présents dans le formulaire). Sans clé, il vous répond avec la base locale et vous indique, le cas échéant : « …configure une clé API (étape PROPAGATION → COPILOTE IA) pour que je puisse répondre plus librement. »
