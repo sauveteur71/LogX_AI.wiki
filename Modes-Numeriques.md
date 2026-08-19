@@ -12,12 +12,44 @@ Onglet **MODE NUMÉRIQUE** de la barre de navigation (remplace l'ancien accès d
 
 Décodeur/émetteur FT8 complet, avec son propre codec (empaquetage, CRC-14, LDPC) et sa propre synthèse/démodulation audio — testés indépendamment, pas une adaptation d'un decodeur tiers.
 
-- **Réception** : choix du périphérique d'entrée, bouton **▶ Écouter**, chute d'eau (waterfall) + tableau des décodages (heure UTC, fréquence Hz, score, message). Un cycle dure 15 s comme le standard FT8 ; le calcul peut mettre 1-3 s à s'afficher après la fin du cycle, ce qui est normal.
+- **Réception** : choix du périphérique d'entrée, bouton **▶ Écouter**, chute d'eau (waterfall) + tableau des décodages (heure UTC, fréquence Hz, DT, **SNR en dB**, message). Un cycle dure 15 s comme le standard FT8 ; le calcul peut mettre 1-3 s à s'afficher après la fin du cycle, ce qui est normal.
 - **CQ entendus** (colonne de gauche) : liste des indicatifs ayant appelé CQ pendant la session, les plus récents en premier — cliquer dessus prépare une réponse.
 - **Ma station / appel sélectionné** (colonne de droite) : indicatif et locator configurés, bande/fréquence lues depuis le CAT si activé, et pour tout décodage cliqué : distance et cap calculés depuis son locator.
 - **Émission** : périphérique de sortie, réglage du ton (Hz, 1500 par défaut), case **Activer l'émission** (doit être cochée pour débloquer le bouton Envoyer), champ de message libre (ex. `CQ F4GLD JN18`). Un message programmé part toujours calé sur le prochain créneau UTC de 15 s, jamais immédiatement.
-- **Log automatique** : après un échange RRR/73 détecté, une invite propose d'ajouter le QSO au carnet en un clic ; le journal des QSO de la session reste visible dans la colonne de droite.
-- **Sécurité** : aucune émission automatique sans confirmation humaine. Chaque transmission part d'un clic explicite sur Envoyer — pas de séquenceur qui boucle seul.
+- **Log automatique** : après un échange RRR/73 détecté, une invite propose d'ajouter le QSO au carnet en un clic, avec les reports **réellement échangés** pendant le QSO. Si ce correspondant vient d'être enregistré depuis cette page, l'invite le dit — elle n'est pas identique à la première. Le journal des QSO de la session reste visible dans la colonne de droite.
+### Mode d'envoi : ce qui part sur l'air, et sur quel geste
+
+Le sélecteur **MODE D'ENVOI**, sous le champ de message, décide de la suite. Lisez-le avant votre premier essai en émission.
+
+| Mode | Ce qu'il fait |
+|---|---|
+| **Manuel** *(par défaut)* | Un message par action. Rien ne s'enchaîne. |
+| **Assisté** | Prépare le message juste (grille, report, RRR, 73) et **attend** que vous appuyiez sur Envoyer. |
+| **Séquenceur** | Déroule le QSO complet tout seul — appel, grille, reports, RRR, 73 — **relance** tant que la station n'a pas répondu, et enregistre le contact au carnet. |
+
+> ⚠️ **Le séquenceur émet sans intervention.** Une fois lancé, il transmet de lui-même sur plusieurs créneaux successifs. C'est le but ; encore faut-il le savoir. Ne l'armez pas sur une station que vous ne surveillez pas, et vérifiez que votre indicatif et votre locator sont justes avant de le lancer.
+
+### Sécurité d'émission
+
+**Un seul geste autorise l'émission : cocher « Activer l'émission ».** Tant que la case est décochée, rien ne part sur l'air, quel que soit le mode d'envoi choisi. C'est cette case, et elle seule, qui arme la radio — le mode d'envoi ne décide que de ce qui se passe *ensuite*.
+
+Un message programmé part toujours calé sur le prochain créneau UTC de 15 s, jamais immédiatement : vous avez toujours quelques secondes pour changer d'avis.
+
+**Cinq façons d'arrêter le séquenceur**, toutes équivalentes :
+
+- la touche **Échap** ;
+- le bouton **■ STOP SÉQUENCE** ;
+- décocher **Activer l'émission** ;
+- couper l'écoute ;
+- changer de mode d'envoi.
+
+Il s'arrête aussi **de lui-même** dans deux cas : au bout du nombre de relances que vous avez fixé, et si la station appelée répond à quelqu'un d'autre.
+
+### Ton d'émission et propreté du signal
+
+Un ton d'émission **sous 1500 Hz** voit son harmonique 2 tomber dans la passe-bande de la radio et partir sur l'air comme parasite. La page vous prévient et chiffre la fréquence exacte du parasite pour le ton choisi.
+
+L'option **Ton propre (décalage VFO)**, désactivée par défaut, décale la fréquence de la radio pendant l'émission pour que le ton audio reste entre 1500 et 2000 Hz, puis la restaure. La fréquence réellement émise ne change pas. Elle nécessite le pilotage CAT.
 
 ## RTTY natif
 
