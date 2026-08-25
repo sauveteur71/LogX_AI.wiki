@@ -26,6 +26,10 @@ Le sélecteur **MODE D'ENVOI**, sous le champ de message, décide de la suite. L
 | **Manuel** *(par défaut)* | Un message par action. Rien ne s'enchaîne. |
 | **Assisté** | Prépare le message juste (grille, report, RRR, 73) et **attend** que vous appuyiez sur Envoyer. |
 | **Séquenceur** | Déroule le QSO complet tout seul — appel, grille, reports, RRR, 73 — **relance** tant que la station n'a pas répondu, et enregistre le contact au carnet. |
+| **Copilote** | Sur un décodage « pour moi », l'IA calcule la réponse standard (grille → report → R+report → RR73…) et la **propose** dans la barre d'émission ; c'est vous qui appuyez sur ÉMETTRE. **Jamais d'émission spontanée.** Une file d'attente gère le pile-up (priorité : station cliquée > nouveau DXCC > premier arrivé) et oublie les stations qui ne rappellent plus. |
+| **Copilote auto** | Comme Copilote, mais **émet après un délai réglable** (3, 5, 8 ou 12 s) **sauf si vous annulez** dans la fenêtre — un décompte reste affiché, STOP TX ou ÉMETTRE reprennent la main. C'est le **seul** mode où l'IA déclenche elle-même l'émission, et il faut l'avoir explicitement choisi. |
+
+> 🧾 **Traçabilité copilote.** Chaque émission déclenchée par le copilote (manuelle ou après délai) est **gravée dans un journal d'audit** côté serveur, tout comme le QSO finalement enregistré — consultable dans le panneau repliable **« Journal d'émission »** de la page FT8, même après avoir fermé le navigateur. Le copilote prépare et, au plus, temporise ; la décision reste tracée et réversible.
 
 > ⚠️ **Le séquenceur émet sans intervention.** Une fois lancé, il transmet de lui-même sur plusieurs créneaux successifs. C'est le but ; encore faut-il le savoir. Ne l'armez pas sur une station que vous ne surveillez pas, et vérifiez que votre indicatif et votre locator sont justes avant de le lancer.
 

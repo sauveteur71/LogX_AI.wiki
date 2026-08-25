@@ -45,3 +45,12 @@ La page CONFIG offre deux niveaux d'aide :
 
 1. Un **« ? »** à côté de chaque champ connu : explication immédiate tirée d'une base locale d'environ 170 fiches — **sans réseau ni clé API**, dès le premier lancement.
 2. Le bouton flottant **Assistant** : un panneau de questions libres. Il cherche d'abord dans la base locale ; si une clé IA est renseignée, il peut poser la question au copilote (réponse courte, limitée aux champs réellement présents dans le formulaire). Sans clé, il vous répond avec la base locale et vous indique, le cas échéant : « …configure une clé API (étape PROPAGATION → COPILOTE IA) pour que je puisse répondre plus librement. »
+
+### 13.6 Le copilote d'émission (FT8, CW, SSB) — sans clé API
+
+À ne pas confondre avec le copilote de chat ci-dessus : le **copilote d'émission** prépare le prochain message à envoyer et **ne nécessite aucune clé API** — c'est de la logique de protocole déterministe, pas un appel à un modèle de langage. Il fonctionne donc dès le premier lancement, hors ligne.
+
+- **En FT8**, sur un décodage « pour moi », il calcule la réponse standard et la propose dans la barre d'émission ; un niveau « Copilote auto » peut émettre après un délai réglable **sauf annulation**. Détails et garde-fous : voir [Modes numériques](Modes-Numeriques).
+- **En CW et en SSB**, quand l'indicatif du correspondant est résolu (lookup), il prépare l'échange à envoyer — **proposition seule**, jamais de déclenchement automatique.
+
+Le principe reste le même partout : **l'IA prépare, l'humain valide**. Toute émission déclenchée via le copilote FT8 est en outre inscrite dans un journal d'audit consultable.
