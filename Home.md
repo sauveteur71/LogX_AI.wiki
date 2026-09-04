@@ -17,7 +17,7 @@ Ce wiki reprend le [guide utilisateur](https://github.com/sauveteur71/LogX_AI/bl
 | Utiliser l'écran de saisie au quotidien | [Logbook-quotidien](Logbook-quotidien) |
 | Dérouler un concours du début à la fin | [Faire-un-concours](Faire-un-concours) |
 | Piloter la radio par CAT/Hamlib/TCI | [Piloter-sa-radio](Piloter-sa-radio) |
-| Décoder/émettre en FT8 ou RTTY sans WSJT-X | [Modes-Numeriques](Modes-Numeriques) |
+| Décoder/émettre en FT8, RTTY ou SSTV sans logiciel tiers | [Modes-Numeriques](Modes-Numeriques) |
 | Lire la propagation, chasser le DX, écouter à distance | [Cartes-Propagation-Chasse](Cartes-Propagation-Chasse) |
 | Activer un sommet/parc en POTA, SOTA, WWFF, IOTA, WCA | [Portable-POTA-SOTA](Portable-POTA-SOTA) |
 | Faire tourner un radioclub ou une expédition à plusieurs postes | [Multi-poste-Expedition-Radioclub](Multi-poste-Expedition-Radioclub) |
@@ -31,7 +31,7 @@ Ce wiki reprend le [guide utilisateur](https://github.com/sauveteur71/LogX_AI/bl
 
 - **41 concours intégrés** (REF, IARU R1, CQ WW/WPX, ARRL DX/FD, SOTA/POTA, WAE, UBA, Russian DX, All Asian, Stew Perry, ARRL 10/160m…) + le calendrier mondial WA7BNM au complet.
 - **Copilote IA en session** : recommandation RUN vs Search & Pounce, plan de bande, impact score de chaque spot.
-- **FT8 et RTTY natifs dans le navigateur** : décodage/émission sans WSJT-X/JTDX/MSHV, chacun en fenêtre détachable.
+- **FT8, RTTY et SSTV natifs dans le navigateur** : décodage/émission sans logiciel tiers (WSJT-X, MMSSTV…), chacun en fenêtre détachable. SSTV : 23 modes, reconnaissance automatique (VIS).
 - **VOACAP point-à-point** : vrai moteur de prévision de propagation (NTIA/ITS) entre votre station et n'importe quel point du globe.
 - **Onglet PROPAG** : ouvertures par bande, cluster filtré bande **et** mode, carrés, concours actifs, la bande se choisit à la main ou suit la radio.
 - Radio CAT via Hamlib/rigctld, TCI, pont WSJT-X ; pilotage ampli et rotor ; **Wait & Pounce** en FT8/FT4 à quatre niveaux.

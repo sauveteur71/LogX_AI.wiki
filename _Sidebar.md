@@ -11,7 +11,7 @@
 - [Logbook au quotidien](Logbook-quotidien)
 - [Faire un concours](Faire-un-concours)
 - [Piloter sa radio](Piloter-sa-radio)
-- [Modes numériques (FT8/RTTY)](Modes-Numeriques)
+- [Modes numériques (FT8/RTTY/SSTV)](Modes-Numeriques)
 
 **Trafic & DX**
 - [Cartes, propagation, chasse](Cartes-Propagation-Chasse)
